@@ -85426,5 +85426,12 @@
     "author": "Ruben nielsen",
     "description": "Set a scene behind your notes: 63 moving styles such as a black hole, a fjord or a town at night, or your own pictures and videos, all with their own sliders. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ruuuuuubi/vaultscape"
+  },
+  {
+    "id": "markdown-carousel",
+    "name": "Markdown Carousel",
+    "author": "Nader7x",
+    "description": "Render Antigravity-style fenced carousel Markdown blocks with zero interference across Reading View and Live Preview.",
+    "repo": "Nader7x/markdown-carousel"
   }
 ]
